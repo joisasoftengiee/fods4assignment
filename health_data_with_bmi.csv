@@ -1,0 +1,11 @@
+age,height,weight,gender,BMI,Health_Status
+25,175,70,Male,22.86,Healthy range
+34,162,55,Female,20.96,Healthy range
+45,180,85,Male,26.23,Overweight risk
+22,168,60,Female,21.26,Healthy range
+56,170,75,Male,25.95,Overweight risk
+29,158,52,Female,20.83,Healthy range
+41,188,90,Male,25.46,Overweight risk
+38,165,68,Female,24.98,Critical health condition
+50,172,80,Male,27.04,Overweight risk
+19,160,50,Female,19.53,Healthy range
